@@ -14,7 +14,9 @@ cask "editsift" do
 
   caveats <<~EOS
     EditSift is ad hoc signed, without Apple Developer ID signing or notarization.
-    If macOS blocks the first launch, see Apple's guidance:
+    If macOS cannot verify the developer on first launch, check the download
+    source. If you trust this copy, go to System Settings > Privacy & Security
+    and choose Open Anyway for EditSift.
     https://support.apple.com/en-us/102445
   EOS
 end
