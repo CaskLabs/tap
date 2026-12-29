@@ -1,6 +1,6 @@
 cask "macwebcamcontroller" do
-  version "0.5.0"
-  sha256 "0910fb50da6ae73981906ece14ec29f2f675c3f763d70e6777ef3823e431cf72"
+  version "0.6.0"
+  sha256 "d84f43e02d3bbf3185e4dbb64aba879bb1cb1d0e2b5f29318e66d23040dcfbce"
 
   url "https://github.com/CaskLabs/MacWebcamController/releases/download/v#{version}/MacWebcamController-#{version}.zip"
   name "MacWebcamController"
